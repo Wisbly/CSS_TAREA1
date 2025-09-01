@@ -1,0 +1,111 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Raleway", sans-serif;
+}
+
+.padre {
+  display: flex;
+  flex-direction: row;
+  min-height: 100vh;
+}
+
+.menu {
+  background-color: #ffff;
+  color: #1b1f21;
+  flex: 0 0 280px;
+  padding: 5px;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+main {
+  display: flex;
+  flex-direction: column;
+  background-color: #e8ebe4;
+  flex: 1 1 auto;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  min-height: 100vh;
+}
+
+MAIN img {
+  width: 250px;
+  height: 250px;
+  border-radius: 10px;
+}
+MAIN h1 {
+  font-size: 40px;
+  color: #1b1f21;
+}
+MAIN p {
+  color: #444749;
+  font-size: 20px;
+}
+MAIN span {
+  font-size: 20px;
+  color: #1b1f21;
+  font-weight: bold;
+}
+.PERFIL {
+  padding-left: 20px;
+  border-bottom: #bec1bb solid 1px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 10px;
+  padding-bottom: 15px;
+}
+.ICONOS {
+  display: flex;
+  gap: 10px;
+  margin-left: auto;
+  margin-right: 20px;
+  height: 30px;
+  width: 30px;
+  align-items: center;
+}
+
+.NUEVO_CHAT {
+  background-color: #a491d2;
+  display: flex;
+  color: #ffff;
+  padding: 10px;
+  cursor: pointer;
+  align-items: Center;
+  justify-content: center;
+  margin: 20px;
+}
+.CHAT {
+  border-top: #bec1bb solid 1px;
+  display: flex;
+  padding-bottom: 5px;
+  padding-top: 8px;
+  margin-bottom: 4px;
+  cursor: pointer;
+  align-items: center;
+  gap: 10px;
+  padding-left: 20px;
+  justify-content: flex-start;
+}
+.AVATAR img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
+.TEXTO {
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: start;
+  gap: 5px;
+}
+.texto h4 {
+  color: #444749;
+}
+.texto p {
+  color: #828485;
+  font-size: 14px;
+}
